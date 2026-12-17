@@ -1,0 +1,10 @@
+body{font-family:Inter,system-ui,sans-serif}h1,h2,h3{font-weight:400}
+html{scroll-behavior:smooth}body{margin:0;background:#F5F3EE}section[id]{scroll-margin-top:12px}
+a.card:hover>div:first-child{filter:brightness(1.05)}a.card:hover div[style*="Tiro"]{text-decoration:underline;text-underline-offset:4px}
+.opt{cursor:pointer}.opt.on{background:#3B4A31!important;color:#fff!important;border-color:#3B4A31!important}
+#drawer{position:fixed;top:0;right:0;width:440px;height:100%;background:#F5F3EE;box-shadow:-20px 0 60px rgba(31,42,28,.25);transform:translateX(100%);transition:transform .25s;z-index:20;padding:32px;box-sizing:border-box;display:flex;flex-direction:column;font-family:Inter,sans-serif;color:#1F2A1C}
+#drawer.open{transform:none}#scrim{position:fixed;inset:0;background:rgba(31,42,28,.35);z-index:19;display:none}#scrim.open{display:block}
+#drawer h3{font:600 28px 'Tiro Devanagari Hindi',Georgia,serif;margin:0}#drawer .row{display:flex;gap:14px;padding:16px 0;border-bottom:1px solid #D8D2C4}#drawer .row i{width:72px;height:72px;background-size:cover;background-position:center;flex:none}
+#drawer button{font:inherit;cursor:pointer}.go{margin-top:20px;height:58px;width:100%;background:#3B4A31;color:#fff;border:0;font-size:16px!important;font-weight:600}
+.toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%);background:#1F2A1C;color:#F5F3EE;padding:14px 22px;font:15px Inter,sans-serif;z-index:30}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
